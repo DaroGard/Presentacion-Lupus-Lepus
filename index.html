@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lupus-Lepus</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <div id="carouselExampleIndicators" class="carousel slide carousel-fade">
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active"
+                style="background: url('https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;">
+                <div class="slide-title visible">LUPUS-LEPUS</div>
+                <div class="slide-number visible">01</div>
+                <div class="slide-content">
+                    <h1 id="main-title" class="text-content visible">Modelo Depredador–Presa</h1>
+                    <p class="text-content visible">Simulación de dos poblaciones que interactúan entre sí: una actúa como presa y la otra como depredador.
+                    </p>
+
+                    <div class="tech-stack">
+                        <i class="tech-icon fas fa-rocket visible" title="Astro"></i>
+                        <i class="tech-icon fab fa-js-square visible" title="JavaScript"></i>
+                        <i class="tech-icon fab fa-react visible" title="React"></i>
+                        <i class="tech-icon fas fa-water visible" title="Tailwind"></i>
+                    </div>
+
+                    <div class="agents-container">
+                        <img src="/assets/icons/rabbit.svg" class="agent-img visible floating"
+                            style="animation-delay: 0s;" />
+                        <img src="/assets/icons/wolf.svg" class="agent-img visible floating"
+                            style="animation-delay: 1s;" />
+                        <img src="/assets/icons/carrot.svg" class="agent-img visible floating"
+                            style="animation-delay: 2s;" />
+                    </div>
+                </div>
+
+                <div class="navigation-instruction">
+                    <i class="fas fa-chevron-left me-2"></i> Usa las flechas para navegar <i
+                        class="fas fa-chevron-right ms-2"></i>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item" style="background: url('/assets/img/hero.avif') center/cover no-repeat;">
+                <div class="slide-title">AGENTES DEL ECOSISTEMA</div>
+                <div class="slide-number">02</div>
+                <div class="slide-content">
+                    <h2 class="text-content">Agentes en el Ecosistema</h2>
+                    <p class="text-content">Cada individuo es un agente autónomo con propiedades específicas: energía,
+                        posición, velocidad y probabilidad de reproducción.</p>
+
+                    <div class="card-slide" id="card1">
+                        <p class="text-content">Los agentes interactúan entre sí y con su entorno mediante reglas
+                            predefinidas que simulan comportamientos naturales como búsqueda de alimento, reproducción y
+                            supervivencia.</p>
+                        <div class="feature-container">
+                            <div class="feature-item">
+                                <i class="fas fa-bolt feature-icon" style="color: var(--accent-color);"></i>
+                                <p>Energía</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-map-marker-alt feature-icon" style="color: var(--accent-color);"></i>
+                                <p>Posición</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-dna feature-icon" style="color: var(--accent-color);"></i>
+                                <p>Reproducción</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item" style="background: url('assets/img/w.jpg') center/cover no-repeat;">
+                <div class="slide-title">REGLAS DEL MODELO</div>
+                <div class="slide-number">03</div>
+                <div class="slide-content">
+                    <h2 class="text-content">Reglas del Modelo</h2>
+                    <p class="text-content">Los agentes siguen un conjunto de reglas que determinan su comportamiento:
+                        movimiento, búsqueda de alimento, reproducción y muerte por inanición.</p>
+
+                    <div class="card-slide" id="card2">
+                        <p class="text-content">Estas reglas generan dinámicas poblacionales complejas que pueden
+                            visualizarse en gráficos de evolución temporal y animaciones interactivas en tiempo real.
+                        </p>
+
+                        <div class="pop-cycle">
+                            <div class="d-flex align-items-end justify-content-around h-100 p-3">
+                                <div class="bg-danger rounded" style="width: 15%; height: 40%;"></div>
+                                <div class="bg-primary rounded" style="width: 15%; height: 70%;"></div>
+                                <div class="bg-danger rounded" style="width: 15%; height: 60%;"></div>
+                                <div class="bg-primary rounded" style="width: 15%; height: 30%;"></div>
+                                <div class="bg-danger rounded" style="width: 15%; height: 50%;"></div>
+                                <div class="bg-primary rounded" style="width: 15%; height: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item" style="background: url('/assets/img/m.avif') center/cover no-repeat;">
+                <div class="slide-title">TEORÍA LOTKA-VOLTERRA</div>
+                <div class="slide-number">04</div>
+                <div class="slide-content">
+                    <h2 class="text-content">Teoría Lotka–Volterra</h2>
+                    <p class="text-content">El modelo matemático que describe las interacciones entre depredadores y
+                        presas, mostrando cómo sus poblaciones oscilan en ciclos regulares.</p>
+
+                    <div class="card-slide" id="card3">
+                        <div class="equation-box">
+                            <p>Ecuaciones del modelo:</p>
+                            <p>dR/dt = αR - βRF</p>
+                            <p>dF/dt = δRF - γF</p>
+                            <p>Donde R = población de presas, F = población de depredadores</p>
+                        </div>
+                        <p class="text-content">Esto genera oscilaciones naturales observables en los gráficos de
+                            población, donde el aumento de presas precede al aumento de depredadores.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item"
+                style="background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80') center/cover no-repeat;">
+                <div class="slide-title">RECURSOS Y EQUILIBRIO</div>
+                <div class="slide-number">05</div>
+                <div class="slide-content">
+                    <h2 class="text-content">Zanahorias y Equilibrio</h2>
+                    <p class="text-content">Las zanahorias representan el recurso alimenticio primario para los conejos,
+                        regulando su reproducción y añadiendo estabilidad al ecosistema.</p>
+
+                    <div class="card-slide" id="card4">
+                        <p class="text-content">La disponibilidad de alimento es clave para el equilibrio del sistema:
+                            suficiente comida = estabilidad; escasez = riesgo de colapso poblacional.</p>
+                        <div class="feature-container">
+                            <div class="feature-item">
+                                <i class="fas fa-seedling feature-icon" style="color: #ffa500;"></i>
+                                <p>Recurso Alimenticio</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-balance-scale feature-icon" style="color: var(--accent-color);"></i>
+                                <p>Equilibrio del Ecosistema</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-pie feature-icon" style="color: #ff6b6b;"></i>
+                                <p>Distribución de Recursos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+        <div class="slide-indicators">
+            <div class="indicator active" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"></div>
+            <div class="indicator" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></div>
+            <div class="indicator" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></div>
+            <div class="indicator" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></div>
+            <div class="indicator" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
